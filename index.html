@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yayasan Pendidikan Cahaya Bangsa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: linear-gradient(90deg, #0d6efd33, #6f42c133);
+      padding: 100px 0;
+    }
+    .card-news { min-height: 180px; }
+    .gallery-img {
+      height: 160px;
+      object-fit: cover;
+      width: 100%;
+      border-radius: 8px;
+    }
+    footer { background: #f8f9fa; padding: 25px 0; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="#home">Yayasan Pendidikan</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+        <li class="nav-item"><a class="nav-link" href="#berita">Berita</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kegiatan">Kegiatan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+        <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-2" href="#donasi">Donasi</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header id="home" class="hero text-center">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Yayasan Pendidikan Cahaya Bangsa</h1>
+    <p class="lead mb-4">Mewujudkan pendidikan berkualitas untuk semua anak bangsa.</p>
+    <a href="#donasi" class="btn btn-lg btn-success">Donasi Sekarang</a>
+  </div>
+</header>
+
+<!-- Tentang Kami -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h2>Tentang Kami</h2>
+        <p><strong>Visi:</strong> Membentuk generasi unggul berkarakter dan berdaya saing.</p>
+        <p><strong>Misi:</strong></p>
+        <ul>
+          <li>Menyelenggarakan pendidikan berkualitas.</li>
+          <li>Memberi beasiswa bagi anak kurang mampu.</li>
+          <li>Mengembangkan kegiatan ekstrakurikuler yang kreatif.</li>
+        </ul>
+        <p><strong>Alamat:</strong> Jl. Merdeka No. 10, Kota Contoh<br>
+           <strong>Telp:</strong> +62 812-3456-7890</p>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://picsum.photos/800/500?random=1" alt="Gambar Yayasan" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Berita -->
+<section id="berita" class="py-5 bg-light">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3>Berita Terbaru</h3>
+      <a href="#" class="text-decoration-none">Lihat Semua &raquo;</a>
+    </div>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card card-news h-100">
+          <div class="card-body">
+            <h5 class="card-title">Pembagian Beasiswa Semester 1</h5>
+            <p class="card-text">Yayasan membagikan beasiswa bagi 50 siswa berprestasi tingkat SMA di wilayah Kota Contoh.</p>
+          </div>
+          <div class="card-footer small text-muted">10 Oktober 2025</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-news h-100">
+          <div class="card-body">
+            <h5 class="card-title">Pelatihan Guru Inovatif</h5>
+            <p class="card-text">Pelatihan metodologi pembelajaran kreatif bagi guru untuk meningkatkan mutu pendidikan.</p>
+          </div>
+          <div class="card-footer small text-muted">22 September 2025</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-news h-100">
+          <div class="card-body">
+            <h5 class="card-title">Kegiatan Bakti Sosial</h5>
+            <p class="card-text">Siswa dan pengurus yayasan mengadakan kegiatan bakti sosial di desa binaan.</p>
+          </div>
+          <div class="card-footer small text-muted">5 Agustus 2025</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kegiatan -->
+<section id="kegiatan" class="py-5">
+  <div class="container">
+    <h3 class="mb-4">Kegiatan & Program</h3>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Program Literasi Digital</h5>
+            <p class="text-muted small">20 Oktober 2025 - Aula Yayasan</p>
+            <p class="card-text">Pelatihan dasar teknologi informasi untuk siswa SMP agar mampu bersaing di era digital.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Festival Pendidikan Anak</h5>
+            <p class="text-muted small">12 November 2025 - Lapangan Kota</p>
+            <p class="card-text">Acara tahunan yang melibatkan lomba kreativitas dan penampilan seni siswa binaan yayasan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Galeri -->
+<section id="galeri" class="py-5 bg-light">
+  <div class="container">
+    <h3 class="mb-4">Galeri Kegiatan</h3>
+    <div class="row g-2">
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=2" class="gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=3" class="gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=4" class="gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=5" class="gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=6" class="gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=7" class="gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=8" class="gallery-img" alt=""></div>
+      <div class="col-6 col-md-3"><img src="https://picsum.photos/400/300?random=9" class="gallery-img" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- Donasi -->
+<section id="donasi" class="py-5">
+  <div class="container">
+    <h3 class="mb-4">Donasi</h3>
+    <div class="row">
+      <div class="col-md-6">
+        <p>Anda dapat mendukung kami melalui donasi. Setiap bantuan sangat berarti untuk pendidikan anak-anak.</p>
+        <ul>
+          <li><strong>Bank BCA:</strong> 123-456-789 a/n Yayasan Pendidikan Cahaya Bangsa</li>
+          <li><strong>Bank BRI:</strong> 987-654-321 a/n Yayasan Pendidikan Cahaya Bangsa</li>
+          <li>Atau isi form donasi di samping ini</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <form onsubmit="alert('Terima kasih atas donasinya! (Form simulasi)'); return false;">
+          <div class="mb-3">
+            <label class="form-label">Nama</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Jumlah Donasi (IDR)</label>
+            <input type="number" class="form-control" required min="1000">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Pesan (opsional)</label>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+          <button class="btn btn-success">Kirim Donasi</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-1">&copy; 2025 Yayasan Pendidikan Cahaya Bangsa</p>
+    <small>Alamat: Jl. Merdeka No. 10, Kota Contoh — Telp: +62 812-3456-7890</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
